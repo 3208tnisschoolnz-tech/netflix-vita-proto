@@ -61,4 +61,14 @@ int main() {
 
         // 상단 헤더 바
         vita2d_draw_rectangle(0, 0, SCREEN_W, 64, RGBA8(10, 10, 10, 255));
-        vita2d_pgf_draw_text(pgf, 36, 42, RGBA8(229, 9, 20, 255), 1.6f
+        vita2d_pgf_draw_text(pgf, 36, 42, RGBA8(229, 9, 20, 255), 1.6f, "NETFLIX");
+
+        vita2d_end_drawing();
+        vita2d_swap_buffers();
+    }
+
+    vita2d_free_pgf(pgf);
+    vita2d_fini();
+    sceKernelExitProcess(0);
+    return 0;
+}
